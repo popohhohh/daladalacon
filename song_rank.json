@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-06T22:37:23.406Z",
+  "updateTime": "2026-12-08T04:47:24.466Z",
   "songs": [
     {
       "title": "明天我會是更好的人嗎",
@@ -10,7 +10,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/crWGEFec9jM/mqdefault.jpg",
       "publishedAt": "2024-11-06T12:00:07Z",
-      "views": 240896,
+      "views": 241033,
       "likes": 5289,
       "comments": 353,
       "engagement": 2.34,
@@ -25,8 +25,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/gvkijPmbl-g/mqdefault.jpg",
       "publishedAt": "2024-06-06T12:00:17Z",
-      "views": 211434,
-      "likes": 6183,
+      "views": 211533,
+      "likes": 6184,
       "comments": 389,
       "engagement": 3.11,
       "durationSeconds": 424
@@ -40,7 +40,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/EqDoZplwxUk/mqdefault.jpg",
       "publishedAt": "2025-04-23T12:00:06Z",
-      "views": 170694,
+      "views": 170806,
       "likes": 4245,
       "comments": 249,
       "engagement": 2.63,
@@ -55,8 +55,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/r1qUpvtTHlk/mqdefault.jpg",
       "publishedAt": "2024-09-04T12:00:07Z",
-      "views": 164495,
-      "likes": 3889,
+      "views": 164606,
+      "likes": 3890,
       "comments": 168,
       "engagement": 2.47,
       "durationSeconds": 386
@@ -70,7 +70,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/N5iwakHAYl8/mqdefault.jpg",
       "publishedAt": "2026-01-14T12:00:07Z",
-      "views": 123773,
+      "views": 124009,
       "likes": 3033,
       "comments": 227,
       "engagement": 2.63,
@@ -85,8 +85,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/XGMedSY03FU/mqdefault.jpg",
       "publishedAt": "2026-10-23T14:45:08Z",
-      "views": 119844,
-      "likes": 3069,
+      "views": 120258,
+      "likes": 3070,
       "comments": 147,
       "engagement": 2.68,
       "durationSeconds": 495
@@ -100,8 +100,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/Ass__jb93sc/mqdefault.jpg",
       "publishedAt": "2026-06-24T12:00:06Z",
-      "views": 98828,
-      "likes": 2169,
+      "views": 99094,
+      "likes": 2172,
       "comments": 145,
       "engagement": 2.34,
       "durationSeconds": 587
@@ -115,7 +115,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/s4HcWjeUW40/mqdefault.jpg",
       "publishedAt": "2025-02-26T12:00:11Z",
-      "views": 98592,
+      "views": 98638,
       "likes": 2410,
       "comments": 151,
       "engagement": 2.6,
@@ -130,8 +130,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/Nd3Ts0dgkMI/mqdefault.jpg",
       "publishedAt": "2025-07-23T12:00:06Z",
-      "views": 95832,
-      "likes": 2318,
+      "views": 95895,
+      "likes": 2319,
       "comments": 159,
       "engagement": 2.58,
       "durationSeconds": 479
@@ -145,10 +145,10 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/mWd1W61nDX8/mqdefault.jpg",
       "publishedAt": "2026-03-04T12:00:06Z",
-      "views": 94046,
+      "views": 94218,
       "likes": 2337,
       "comments": 144,
-      "engagement": 2.64,
+      "engagement": 2.63,
       "durationSeconds": 429
     }
   ]
