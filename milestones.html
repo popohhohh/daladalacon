@@ -461,6 +461,22 @@
       border: 1px solid #e0e0e0;
       color: #555;
     }
+.to-be-continued {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--node-dot);
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+}
+
+/* 上方的三個小點，像時間軸還在延伸 */
+.to-be-continued::before {
+  content: '⋮';
+  display: block;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+    
   </style>
 </head>
 <body>
@@ -1057,7 +1073,7 @@
           </a>
         </div>
       </div>
-
+    <div class="to-be-continued">To be continued...</div>
     </div>
   </div>
 
