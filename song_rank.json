@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-29T00:25:46.701Z",
+  "updateTime": "2026-12-29T22:00:05.607Z",
   "songs": [
     {
       "title": "明天我會是更好的人嗎",
@@ -10,8 +10,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/crWGEFec9jM/mqdefault.jpg",
       "publishedAt": "2024-11-06T12:00:07Z",
-      "views": 243398,
-      "likes": 5301,
+      "views": 243496,
+      "likes": 5302,
       "comments": 354,
       "engagement": 2.32,
       "durationSeconds": 505
@@ -25,7 +25,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/gvkijPmbl-g/mqdefault.jpg",
       "publishedAt": "2024-06-06T12:00:17Z",
-      "views": 213785,
+      "views": 213873,
       "likes": 6190,
       "comments": 390,
       "engagement": 3.08,
@@ -40,7 +40,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/EqDoZplwxUk/mqdefault.jpg",
       "publishedAt": "2025-04-23T12:00:06Z",
-      "views": 173440,
+      "views": 173584,
       "likes": 4265,
       "comments": 249,
       "engagement": 2.6,
@@ -55,26 +55,11 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/r1qUpvtTHlk/mqdefault.jpg",
       "publishedAt": "2024-09-04T12:00:07Z",
-      "views": 167194,
-      "likes": 3926,
+      "views": 167320,
+      "likes": 3927,
       "comments": 168,
       "engagement": 2.45,
       "durationSeconds": 386
-    },
-    {
-      "title": "我不在你的眼裡",
-      "isMerged": true,
-      "relatedVideoIds": [
-        "N5iwakHAYl8",
-        "IViVCxSffG4"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/N5iwakHAYl8/mqdefault.jpg",
-      "publishedAt": "2026-01-14T12:00:07Z",
-      "views": 128506,
-      "likes": 3047,
-      "comments": 227,
-      "engagement": 2.55,
-      "durationSeconds": 416
     },
     {
       "title": "你有什麼罪",
@@ -85,11 +70,26 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/XGMedSY03FU/mqdefault.jpg",
       "publishedAt": "2026-10-23T14:45:08Z",
-      "views": 128373,
-      "likes": 3118,
+      "views": 128880,
+      "likes": 3120,
       "comments": 148,
       "engagement": 2.54,
       "durationSeconds": 495
+    },
+    {
+      "title": "我不在你的眼裡",
+      "isMerged": true,
+      "relatedVideoIds": [
+        "N5iwakHAYl8",
+        "IViVCxSffG4"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/N5iwakHAYl8/mqdefault.jpg",
+      "publishedAt": "2026-01-14T12:00:07Z",
+      "views": 128699,
+      "likes": 3047,
+      "comments": 227,
+      "engagement": 2.54,
+      "durationSeconds": 416
     },
     {
       "title": "爛尾",
@@ -100,8 +100,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/Ass__jb93sc/mqdefault.jpg",
       "publishedAt": "2026-06-24T12:00:06Z",
-      "views": 104482,
-      "likes": 2194,
+      "views": 104752,
+      "likes": 2197,
       "comments": 146,
       "engagement": 2.24,
       "durationSeconds": 587
@@ -115,7 +115,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/s4HcWjeUW40/mqdefault.jpg",
       "publishedAt": "2025-02-26T12:00:11Z",
-      "views": 99993,
+      "views": 100098,
       "likes": 2429,
       "comments": 151,
       "engagement": 2.58,
@@ -130,8 +130,8 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/Nd3Ts0dgkMI/mqdefault.jpg",
       "publishedAt": "2025-07-23T12:00:06Z",
-      "views": 97718,
-      "likes": 2331,
+      "views": 97818,
+      "likes": 2332,
       "comments": 159,
       "engagement": 2.55,
       "durationSeconds": 479
@@ -145,10 +145,10 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/mWd1W61nDX8/mqdefault.jpg",
       "publishedAt": "2026-03-04T12:00:06Z",
-      "views": 97475,
-      "likes": 2348,
+      "views": 97677,
+      "likes": 2349,
       "comments": 144,
-      "engagement": 2.56,
+      "engagement": 2.55,
       "durationSeconds": 429
     }
   ]
